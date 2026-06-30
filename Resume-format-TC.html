@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<head>
+<title>Tayyaba's Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+
+<style>
+
+html {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+body {
+		font-family: 'Lato', -apple-system, sans-serif;
+		  color: #2D3748; /* Dark charcoal instead of stark black for a premium look */
+		  line-height: 1.6;
+		  font-size: 11pt; /* Standard resume font size */
+		  margin: 0;
+		  padding: 0;
+    }
+.pagebody{
+	display: inline-flex;
+	width: 100%;
+	height: 98%;
+	margin-bottom:2em;
+	margin-top:2em;
+}
+.leftSection{
+	width: 30% !important;
+    margin-left: 50px;
+    display: inline-block;
+	background-color: #F0F4F8; /* Subtle icy blue-gray */
+	border-right: 1px solid #D9E2EC;
+	margin-top: 3em;
+	padding-right: 10px;
+}
+.rightSection{
+	display: inline-block;
+    margin-top: 3em;
+    margin-left: 1em;
+	margin-right: 2em;
+}
+.name-section{
+	
+}
+.line-break::after {
+  content: "\A";
+  white-space: pre;
+}
+.keep-my-enters {
+  white-space: pre-line;
+}
+contact-section{
+	display: grid;
+	padding-bottom: 2em;
+
+}
+experience-section{
+	display: block;
+	margin-top: 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700; /* Bold weight */
+  margin-top: 0;
+  margin-bottom: 0;
+  text-transform: uppercase;
+  color: #4A5568; 
+}
+h4,h3{
+  font-weight: 700;
+  color: #0066CC; /* Vibrant Royal Blue */
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #E2E8F0; 
+  }
+ h5{
+	  font-weight: 500;
+	  color: #0066CC; /* Vibrant Royal Blue */
+	  letter-spacing: 1px;
+	  margin-bottom: 8px;
+	  padding-bottom: 4px;
+	  border-bottom: 2px solid #E2E8F0; 
+ 
+ }
+left-title-section{
+  font-weight: 700;
+  color: #0066CC; /* Vibrant Royal Blue */
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  padding-top: 1em;
+  text-transform: uppercase;
+  border-bottom: 2px solid #E2E8F0; 
+  width: 100%;
+  display: block;
+ 
+  }
+org-section{
+	display: block;
+	width: 100%;
+}
+work-description span{
+	
+	display: block;
+	
+}
+title-section{
+	font-weight: 700;
+	color: #0066CC; /* Vibrant Royal Blue */
+	letter-spacing: 1px;
+	margin-bottom: 8px;
+	padding-bottom: 4px;
+	border-bottom: 2px solid #E2E8F0; 
+	width: 100%;
+	text-transform: uppercase;
+	width: 100%;
+	display: inline-flex;
+}
+org-name{
+	float: left;
+	width: 50%;
+}
+left-content-section{
+	margin-left: 1em;
+	display: block;
+}
+tenure-section{
+	width: 50%;
+    padding-left: 40%;
+    float: right;
+    text-transform: capitalize;
+	text-align: right;
+}
+list-section{
+	display: grid;
+}
+list-item{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+}
+list-section list-col1{
+	font-weight: bold;
+}
+list-col3{
+	display: block;
+	text-align: right;
+}
+.name-section{
+	font-size: 26pt;
+  font-weight: 700;
+  color: #1A202C;
+  letter-spacing: -0.5px;
+  }
+ .material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-size: 11pt;          
+  color: #0066CC;           
+  vertical-align: middle;   
+  margin: 6px;        
+  display: inline-block;
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+}
+list-section span{
+display: block;
+}
+@media print {
+  /* 1. Reset base elements and typography */
+  body {
+    font-size: 9pt;
+    line-height: 1.5;
+    margin-right: 2em;
+    padding: 0;
+  }
+
+  /* 2. Define physical page margins */
+  @page {
+    size: A4 portrait;
+   
+  }
+
+  /* 3. Hide non-essential elements */
+  nav,
+  header,
+  footer,
+  .no-print,
+  button,
+  .actions-container {
+    display: none !important;
+  }
+
+  /* 4. Optimize containers for full page width */
+  .container,
+  .main-content {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* 5. Prevent awkward page breaks in the middle of elements */
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  p, ul, ol, blockquote {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* 6. Enforce page breaks for specific sections */
+  .page-break {
+    page-break-before: always;
+    break-before: always;
+  }
+
+  /* 7. Ensure backgrounds and colors render properly */
+  *,
+  *:before,
+  *:after {
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+   body, p, li, span {
+   
+  }
+
+  /* 8. Make links visible on paper */
+  
+}
+</style>
+</head>
+<body>
+<div class="pagebody">
+<section class="leftSection">
+	<left-content-section>
+	<contact-section>
+		<left-title-section>Contact</left-title-section>
+		<span><span class="material-symbols-outlined">call</span><value>+91 9731485415</value></span>
+		<span><span class="material-symbols-outlined">mail</span><value>cnewtayyaba@gmail.com</value></span>
+		<span><span class="material-symbols-outlined">badge</span><value><a href="https://www.linkedin.com/in/tayyaba-chowdary">linkedin.com/in/tayyaba-chowdary</a></value></span>
+		<span><span class="material-symbols-outlined">hub</span><value><a href="https://github.com/TayzCodes">github.com/TayzCodes</a></value></span>
+	</contact-section>
+
+
+
+	<skills-section>
+		<left-title-section>Skills</left-title-section>
+		<list-section>
+			<h5>BACK END</h5>
+			<span>Java</span>
+			<span>Spring</span>
+			<span>Springboot</span>
+			<span>Postgres Sql</span>
+			<span>Hibernate</span>
+			<span>REST Apis</span>
+			<span>Sql</span>
+		</list-section>
+		<list-section>
+			<h5>FRONT END</h5>
+			<span>Javascript</span>
+			<span>ReactJs</span>
+			<span>Redux</span>
+			<span>Angular</span>
+			<span>Html</span>
+			<span>CSS</span>			
+		</list-section>
+		<list-section>
+			<h5>DEVOPS</h5>
+			<span>Docker</span>
+			<span>Kubernetes</span>
+			<span>Jenkins</span>
+			<span>git</span>
+		</list-section>
+	</skills-section>
+</left-content-section>
+</section>
+<section class="rightSection">
+	<name-section><h2>Tayyaba Chowdary</h2></name-section>
+	<!--<span class="line-break"></span>-->
+	<name-sub-section><h4>Senior Full Stack Developer & Technical lead</h4></name-sub-section>
+	<intro-section>
+		With an experience spanning 12+ years in the field of software development, I have been involved in 
+	every phase of the SDLC. Worked in both backend and front end technologies and with active involvement in the CI/CD pipelines and devops. 
+	With experience moved into designing scalable , high performing, 
+	resilient software systems that can cater to the evolving customer needs
+	</intro-section>
+<experience-section>
+<h3>Experience</h3>
+	<org-section>
+		<title-section>
+			<org-name>British Telecom</org-name>
+			<tenure-section>June 2025 - present </tenure-section>
+		</title-section>
+		<work-description>
+			<span>Working as team lead, leading team with detailed code reviews of front end & backend codes, design, guidance and mentorship</span>
+			<span>Involved in system design and architecture of data intensive, multi- database transaction heavy systems</span>
+			<span>Designing and developing event driven architectures that can run updates across systems at scale of 100Mbx20k records.</span>
+			<span>Designed services that collaborate and refine queries to execute in seconds and provide pagination capabilities and lazy load.</span>
+			<span>Involved in devops activities, security vulnerabilities and management of the same</span>
+		</work-description>
+	
+	</org-section>
+	<org-section>
+	<title-section>
+		<org-name>IBM India Software Labs</org-name>
+		<tenure-section>Aug 2023 - June 2023 </tenure-section>
+	</title-section>
+	
+		<work-description>
+			<span>Worked as an individual contributor to modernize exisiting old jsp based front end pages</span>
+			<span>Refactoring for efficiency, readability and modular front end code</span>
+			<span>Identifying exisitng code flaws and enhancing customer requirements for user management via azure</span>
+		</work-description>
+	</org-section>
+	<org-section>
+	<title-section>
+		<org-name>Cisco India Pvt. Ltd.</org-name>
+		<tenure-section>Nov 2020 - July 2023 </tenure-section>
+	</title-section>
+		<work-description>
+			<span>As an individual contributor with front end leaning role, involved in refactoring and designing legacy marionette based code to renderable components usign ReactJs</span>
+			<span>Worked and supported teams with java & python based code</span>
+			<span>Individual ownership of product- refactor, design and develop new features.</span>
+		</work-description>
+	</org-section>
+	<org-section>
+	<title-section>
+		<org-name>Nokia India</org-name>
+		<tenure-section>July 2013 - Oct 2020 </tenure-section>
+	</title-section>
+		<work-description>
+			<span>Began career as a software engineer and worked across various features for modernizing web applications that use modern javascript tools like Dojo </span>
+			<span>Worked on backend technologies involving java with spring, hibernate, oracle sql, was able to write complex queries with faster retrieval to achieve a highly responsive system</span>
+			<span>Worked to further modernize front end to have AMD modules.</span>
+			<span>Enhanced queries that can give faster retrieval via better indexes and studying evaluation plans</span>
+			<span>As a team lead from 2015, was able to mentor new joinees and drive low level design decisions, designing schemas</span>
+			<span>Worked end to end to move from monolith systems to containerized applciations -  from jenkins, to dockerfiles, ansible configuration.</span>
+			<span>End to end responsibility and ownership of projects
+		</work-description>
+	</org-section>
+</experience-section>
+<recognition-section>
+	<h3>Recognition</h3>
+	<span> Employee recognition at various stages at tenure at Nokis  including night out award, and employee of the month</span>
+	<span> Represented Nokia across colleges in Bengaluru as part of the University Connect programme, giving talks on 5g technology</span>
+<recognition-section>
+
+<education-section>
+<h3>Education</h3>
+<list-section>
+<list-item><list-col1>M.Tech (Computer Science & Engg ) </list-col1><list-col2>R.V. College of Engg. & Tech.(VTU)</list-col2>  <list-col3><i>Year</i> 2011-2013</list-col3></list-item>
+<list-item><list-col1>B.E (Computer Science & Engg ) </list-col1><list-col2>BLDEA's V.PGH College of Engg. & Tech.(VTU)</list-col2> <list-col3><i>Year</i> 2004-2008</list-col3></list-item>
+</list-section>
+</eduction-section>
+
+</section>
+</div>
+</body>
+
+</html>
